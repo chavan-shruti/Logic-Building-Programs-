@@ -1,0 +1,38 @@
+#include<stdio.h >
+#include<stdlib.h>
+
+
+
+long long  factorial (int iNo )     
+{
+    
+int  iCnt = 0;     // loop counter 
+long long  iFact = 0 ;   // used perform summation 
+
+
+
+ for(iCnt=1 , iFact= 1 ; iCnt<=iNo; iCnt++)
+  {
+     iFact= iFact * iCnt ;   
+ 
+  }
+
+  return iFact    ;               // return should outsie the llop 
+}
+ 
+int main()
+{
+   int iValue = 0 ;
+   long long iRet = 0;
+
+   
+   printf("ENTER THE NUMBER:");
+   scanf("%d",&iValue);
+
+   
+   iRet = factorial(iValue);
+
+   printf("factorial is :%lld  \n", iRet);               // long int - format specifier is %ld 
+
+    return EXIT_SUCCESS ; 
+}
