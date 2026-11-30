@@ -1,3 +1,8 @@
+/*
+  while to loop , loop to while ---> doesnt not affect on time complextity 
+  assembly level la fkt loop jato , it doesnt matter it is while or for or do-loop 
+*/
+
 #include<stdio.h>
 #include<stdlib.h>
 #include<stdbool.h>

@@ -10,7 +10,7 @@ void EvenCount(int Arr[] , int iLength)    //iLenght = Array madhe kiti elemt ah
     int iEven = 0 ;
     int iOdd=0 ;
 
-    for(iCnt=0 ; iCnt<=iLength ;iCnt)
+    for(iCnt=0 ; iCnt<=iLength ;iCnt++)
     {
         if ((Arr[iCnt]%2)==0)
         {

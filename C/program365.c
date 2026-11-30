@@ -9,7 +9,7 @@ int CountFreq(int Arr[] , int iLength )    //iLenght = Array madhe kiti elemt ah
     int iCnt = 0 ;
     int ifreq =0 ;
 
-    for(iCnt=0 ; iCnt<iLength ;iCnt)
+    for(iCnt=0 ; iCnt<iLength ;iCnt++)
     {
         if(Arr[iCnt]==11)
         {

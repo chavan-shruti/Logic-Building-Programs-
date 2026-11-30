@@ -14,6 +14,8 @@ int  MaxElements (int Arr[] , int iLength )
     int iCnt = 0 ;
     int iMax = 0 ;
 
+    iMax = 0 ; // issue 
+
     for(iCnt=0 ; iCnt<iLength ; iCnt++)
     {
         if (Arr[iCnt]>iMax)
@@ -56,6 +58,7 @@ int main()
   
    iRet=  MaxElements(ptr,iSize);
 
+   printf("LArgest element is : %d ", iRet); 
  
      free(ptr);
 

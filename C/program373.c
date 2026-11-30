@@ -1,6 +1,9 @@
 /*
-   comparison la if lagtoch 
+   comparison la "if-else" lagtoch 
    array ulta pirvalay
+   iLength = loop count 
+   icnt is starting of array ,tf starts with 0
+
    iCnt = iLength -1 
    icnt[0] array
 
@@ -18,7 +21,7 @@ bool SearchElements (int Arr[] , int iLength , int iNo)
     int iCnt = 0 ;
     bool bFlag = false ; 
 
-
+    //Reverse Traversal 
     for(iCnt=iLength-1  ; iCnt>=0 ;iCnt--)
     {
         if(Arr[iCnt]==iNo)

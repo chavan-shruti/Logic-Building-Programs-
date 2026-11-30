@@ -5,7 +5,7 @@
 int  MinElements (int Arr[] , int iLength )     
 {
     int iCnt = 0 ;
-    int iMin= 0 ;
+    int iMin= 0 ;   //positive number cha mini always 0 
 
     for(iCnt=0 ; iCnt<iLength ; iCnt++)
     {
@@ -49,6 +49,8 @@ int main()
   
    iRet=  MinElements(ptr,iSize);
 
+   printf("Smallest Element is %d",iRet);
+
  
      free(ptr);
 
@@ -62,4 +64,4 @@ Bi-directional have 4 Senarios
 2.even array (element present , early exit )
 3.Odd array (No elemt )
 4.Even Array (element present , early exit )
-*/
+*/ 

@@ -24,11 +24,14 @@ int main()
    }
 
    printf("Enter the Elements :\n");
-   for(iCnt=0;iCnt<=iSize ;iCnt++)
+   for(iCnt=0;iCnt<iSize ;iCnt++)
    {
     scanf("%d",&ptr[iCnt]);           
    }
   
+//function call
+
+
      free(ptr);
 
     return 0 ;

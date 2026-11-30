@@ -16,7 +16,7 @@ bool SearchElements (int Arr[] , int iLength , int iNo)
         }
     }
  
-    return false; 
+    return false;  // Bad proggraming pratice
    
 
 }
